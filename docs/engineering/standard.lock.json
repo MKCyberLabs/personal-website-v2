@@ -1,0 +1,13 @@
+{
+  "version": "MKCYBERLABS-ENG-V1.0",
+  "authoritative_source_commit": "551c5e9a1ce05e32c4ee53f00b53916a9a3d4707",
+  "delivery": "Authorized local bootstrap only; no build or CI dependency",
+  "bootstrap_directory": ".mk-qa",
+  "sha256": {
+    "ENGINEERING_STANDARD.md": "30ad801013971d35fffd08d5fb8ebfddd5c534b551efc68e5361d54ae9814968",
+    "MODEL_ROUTING.md": "8569396dde0de37744cde5fde6134b1d36822227951ecb6b5c2c29cd844fdf8f",
+    "HANDOFF_TEMPLATE.md": "d1ad8c9f5a0fcffffb96e51d4aa0b76adfd419302cd9249d1fc8694a94b6905e"
+  },
+  "publication_commit": "993087a622cf8196a2e3d402260c8f28c286b678",
+  "publication_manifest_sha256": "e1dc8f50236bfbf76d46f2f3ff8d687ed939f9afd89da3bc743c0e27764bb488"
+}
